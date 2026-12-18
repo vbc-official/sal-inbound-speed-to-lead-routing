@@ -1,0 +1,17 @@
+{
+  "name": "sal-inbound-speed-to-lead-routing",
+  "displayName": "Sub-5-Minute Inbound Speed-to-Lead Routing and Qualification (Phân luồng và phản hồi Lead Inbound dưới 5 phút tối ưu tỷ lệ chốt)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/sal-inbound-speed-to-lead-routing",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Sub-5-Minute Inbound Speed-to-Lead Routing and Qualification | Phân luồng và phản hồi Lead Inbound dưới 5 phút tối ưu tỷ lệ chốt - Thiết lập quy trình tự động làm giàu dữ liệu",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply sal-inbound-speed-to-lead-routing (Phân luồng và phản hồi Lead Inbound dưới 5 phút tối ưu tỷ lệ chốt) to my current task",
+    "Validate inputs and checklist for sal-inbound-speed-to-lead-routing"
+  ]
+}
